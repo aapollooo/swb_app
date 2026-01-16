@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "SWB Party Needs - Integrated Management System",
+    "slug": "swb-app",
+    "version": "1.0.0",
+    "description": "Web-based Integrated Management System and Online Reservation for SWB Party Needs with Decision Support System & Mobile Application",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "extra": {
+      "supabaseUrl": "https://wuuxjgxdtfwnncuamvns.supabase.co",
+      "supabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Ind1dXhqZ3hkdGZ3bm5jdWFtdm5zIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Njg0Nzk5ODEsImV4cCI6MjA4NDA1NTk4MX0.yOc4w0bXU1ViD328_A8lkmLZE3C7q5guMmg_tJZoWRw"
+    },
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.paolo.swbapp",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
